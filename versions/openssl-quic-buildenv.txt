@@ -1,1 +1,1 @@
-openssl=3.6.5-1-quic
+openssl=3.6.5-2-quic
